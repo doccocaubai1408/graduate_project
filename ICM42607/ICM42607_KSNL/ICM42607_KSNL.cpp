@@ -1,4 +1,4 @@
-#include "ICM42607_SPI.h"
+#include "ICM42607_KSNL.h"
 #include <math.h>
 
 

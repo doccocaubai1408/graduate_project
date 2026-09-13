@@ -75,7 +75,10 @@ class PID_KSNL
     float pitch_integral;
     float yaw_integral;
 
-
+	//output
+	float output_roll ;
+	float output_pitch ;
+	float output_yaw ;
     // Previous error
     float roll_previous_error;
     float pitch_previous_error;
