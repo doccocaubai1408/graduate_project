@@ -1,0 +1,15 @@
+Added Component: Designator=*(ICM462XX)
+Added Pin To Net: NetName=5V Pin=*-1
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=MISO Pin=*-3
+Added Pin To Net: NetName=MISO Pin=*-3
+Added Pin To Net: NetName=MOSI Pin=*-4
+Added Pin To Net: NetName=CLK Pin=*-5
+Added Pin To Net: NetName=CS2 Pin=*-6
+Added Member To Class: ClassName=Sheet1 Member=Component * INA219-Module
+Added Member To Class: ClassName=Sheet1 Member=Component * PMW3901_Module
+Added Member To Class: ClassName=Sheet1 Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * VL53C5X
+Added Member To Class: ClassName=Sheet1 Member=Component * DPS310 Module

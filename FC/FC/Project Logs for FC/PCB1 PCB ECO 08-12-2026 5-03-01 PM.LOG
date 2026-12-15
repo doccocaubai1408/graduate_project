@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=CLK Pin=U3-P$5
+Added Member To Class: ClassName=Sheet1 Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * INA219-Module
+Added Member To Class: ClassName=Sheet1 Member=Component * PMW3901_Module
+Added Member To Class: ClassName=Sheet1 Member=Component * DPS310 Module
+Added Member To Class: ClassName=Sheet1 Member=Component * GPS NEO10M MODULE

@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=OSC_32_IN Pin=IC1-9
+Change Component Description : Designator=D1 Old Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle New Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle | Bivar Inc. SM0603UYC
+Change Component Description : Designator=D2 Old Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle New Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle | Bivar Inc. SM0603UYC
+Change Component Description : Designator=D3 Old Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle New Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle | Bivar Inc. SM0603UYC
+Change Component Description : Designator=D4 Old Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle New Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle | Bivar Inc. SM0603UYC
+Change Component Description : Designator=D5 Old Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle New Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle | Bivar Inc. SM0603UYC
+Change Component Description : Designator=D6 Old Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle New Description=LED SMD 0603 Ultra Yellow 593nm 70mcd Water Clear Lens 130 Deg Viewing Angle | Bivar Inc. SM0603UYC
+Added Pin To Net: NetName=OSC_32_OUT Pin=IC1-9
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * INA219-Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * PMW3901_Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * VL53C5X
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * DPS310 Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * GPS NEO10M MODULE

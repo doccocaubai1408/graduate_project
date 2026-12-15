@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=MOSI Pin=U1-
+Removed Pin From Net: NetName=SCL Pin=U1-
+Removed Pin From Net: NetName=5V Pin=U1-
+Removed Pin From Net: NetName=GND Pin=U1-
+Added Component: Designator=*(DPS310)
+Added Pin To Net: NetName=3V3 Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-3
+Added Pin To Net: NetName=SCL Pin=*-4
+Added Pin To Net: NetName=SDA Pin=*-6
+Added Member To Class: ClassName=Sheet1 Member=Component * PMW3901_Module
+Added Member To Class: ClassName=Sheet1 Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * INA219-Module
+Added Member To Class: ClassName=Sheet1 Member=Component * DPS310 Module
+Added Member To Class: ClassName=Sheet1 Member=Component * VL53C5X
+Added Room: Name=Sheet1

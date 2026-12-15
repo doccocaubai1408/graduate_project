@@ -1,0 +1,6 @@
+Change Component Designator: OldDesignator=R? NewDesignator=R28
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * DPS310 Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * PMW3901_Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * INA219-Module

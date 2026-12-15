@@ -1,0 +1,8 @@
+Removed Member From Class: ClassName=Sheet1 Member=*
+Added Component: Designator=L?(PCBComponent_1)
+Added Component: Designator=L?(PCBComponent_1)
+Added Pin To Net: NetName=NetL?_1 Pin=L?-1
+Added Pin To Net: NetName=NetL?_1 Pin=L?-2
+Added Net: Name=NetL?_1
+Added Member To Class: ClassName=Sheet1 Member=Component L? L
+Added Member To Class: ClassName=Sheet1 Member=Component L? L

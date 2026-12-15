@@ -1,0 +1,34 @@
+Removed Member From Class: ClassName=ESP32_CONTROL Member=U1
+Added Component: Designator=U4(MODULE_DEVKIT_V1_ESP32-WROOM-32)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/DEVKIT%20V1%20ESP32-WROOM-32/Do+it/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Do it"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "DEVKIT V1 ESP32-WROOM-32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/DEVKIT%20V1%20ESP32-WROOM-32/Do+it/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=U4-1
+Added Pin To Net: NetName=GND Pin=U4-2
+Added Pin To Net: NetName=CS1 Pin=U4-5
+Added Pin To Net: NetName=TX Pin=U4-6
+Added Pin To Net: NetName=RX Pin=U4-7
+Added Pin To Net: NetName=CS2 Pin=U4-8
+Added Pin To Net: NetName=CLK Pin=U4-9
+Added Pin To Net: NetName=MISO Pin=U4-10
+Added Pin To Net: NetName=SDA Pin=U4-11
+Added Pin To Net: NetName=SCL Pin=U4-14
+Added Pin To Net: NetName=MOSI Pin=U4-15
+Added Pin To Net: NetName=C Pin=U4-21
+Added Pin To Net: NetName=CE Pin=U4-23
+Added Pin To Net: NetName=CSN Pin=U4-24
+Added Pin To Net: NetName=M1 Pin=U4-25
+Added Pin To Net: NetName=M2 Pin=U4-26
+Added Pin To Net: NetName=M3 Pin=U4-27
+Added Pin To Net: NetName=M4 Pin=U4-28
+Added Pin To Net: NetName=GND Pin=U4-29
+Added Pin To Net: NetName=5V Pin=U4-30
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * INA219-Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * DPS310 Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * VL53C5X
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * PMW3901_Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component U4 DEVKIT_V1_ESP32-WROOM-32

@@ -1,0 +1,36 @@
+Added Component: Designator=U2(HANDSON_KF301-2P)
+Add component (AddParameter): Name = "AddInBom"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Color"; Value = "Blue"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ConvertToPcb"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "17A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://item.szlcsc.com/datasheet/KF301-5.0-2P/481499.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "CONN-TH_P5.00_KF301-5.0-2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "1x2P 5mm ?? ??:1 ??P?:2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEFA(??)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "KF301-5.0-2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelId"; Value = "92b9673a89d6429f93b6f75db486dcdb"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelName"; Value = "CONN-TH_P5.00_KF301-5.0-2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelTransform"; Value = "417.322,299.21594,0,0,0,0,11.811,7.874,-137.795"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Pins"; Value = "2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of PINs Per Row"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions or Pins"; Value = "1x2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-30?~+120?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "??,P=5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C474881"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "KF301-5.0-2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating (Max)"; Value = "250V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Wire Gauge - AWG"; Value = "14~22"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Wire Gauge - mm2"; Value = "1.5"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=U2-1
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Member To Class: ClassName=Sheet1 Member=Component * PMW3901_Module
+Added Member To Class: ClassName=Sheet1 Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * INA219-Module
+Added Member To Class: ClassName=Sheet1 Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * DPS310 Module
+Added Member To Class: ClassName=Sheet1 Member=Component U2 kf301-5.0-2p

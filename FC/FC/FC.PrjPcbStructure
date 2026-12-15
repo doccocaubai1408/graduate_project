@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=ESP32_CONTROL.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=ESP32_CONTROL.SchDoc|FileName=POWER_STM32.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=ESP32_CONTROL.SchDoc|FileName=SETCHIP_STM32F4.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=ESP32_CONTROL.SchDoc|FileName=STM32F4 & F0 COMMUNICATE.SchDoc|SheetNumber=2

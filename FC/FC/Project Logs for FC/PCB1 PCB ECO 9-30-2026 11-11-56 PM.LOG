@@ -1,0 +1,7 @@
+Added Pin To Net: NetName=SDA Pin=IC1-137
+Added Pin To Net: NetName=SDA Pin=IC2-43
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * DPS310 Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * PMW3901_Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * INA219-Module

@@ -1,0 +1,5 @@
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * VL53C5X
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * INA219-Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * DPS310 Module
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=ESP32_CONTROL Member=Component * PMW3901_Module

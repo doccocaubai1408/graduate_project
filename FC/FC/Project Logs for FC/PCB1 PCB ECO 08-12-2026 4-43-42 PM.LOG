@@ -1,0 +1,80 @@
+Removed Pin From Net: NetName=3V3 Pin=P1-1
+Removed Pin From Net: NetName=GND Pin=P1-2
+Removed Pin From Net: NetName=MOSI Pin=P1-3
+Removed Pin From Net: NetName=CLK Pin=P1-4
+Removed Pin From Net: NetName=MISO Pin=P1-5
+Removed Pin From Net: NetName=CS1 Pin=P1-6
+Removed Pin From Net: NetName=RST Pin=P1-7
+Removed Pin From Net: NetName=5V Pin=P2-1
+Removed Pin From Net: NetName=GND Pin=P2-2
+Removed Pin From Net: NetName=TX Pin=P2-3
+Removed Pin From Net: NetName=RX Pin=P2-4
+Removed Pin From Net: NetName=5V Pin=P3-1
+Removed Pin From Net: NetName=GND Pin=P3-2
+Removed Pin From Net: NetName=MISO Pin=P3-3
+Removed Pin From Net: NetName=MOSI Pin=P3-4
+Removed Pin From Net: NetName=CLK Pin=P3-5
+Removed Pin From Net: NetName=CS2 Pin=P3-6
+Removed Pin From Net: NetName=5V Pin=P4-2
+Removed Pin From Net: NetName=3V3 Pin=P5-2
+Removed Pin From Net: NetName=GND Pin=P5-3
+Removed Pin From Net: NetName=SCL Pin=P5-4
+Removed Pin From Net: NetName=SDA Pin=P5-6
+Removed Pin From Net: NetName=3V3 Pin=P6-1
+Removed Pin From Net: NetName=GND Pin=P6-2
+Removed Pin From Net: NetName=SCL Pin=P6-3
+Removed Pin From Net: NetName=SDA Pin=P6-4
+Removed Pin From Net: NetName=3V3 Pin=P7-1
+Removed Pin From Net: NetName=GND Pin=P7-2
+Removed Pin From Net: NetName=SCL Pin=P7-3
+Removed Pin From Net: NetName=SDA Pin=P7-4
+Removed Pin From Net: NetName=V+ Pin=P7-5
+Removed Member From Class: ClassName=Sheet1 Member=P1
+Removed Member From Class: ClassName=Sheet1 Member=P2
+Removed Member From Class: ClassName=Sheet1 Member=P3
+Removed Member From Class: ClassName=Sheet1 Member=P5
+Removed Member From Class: ClassName=Sheet1 Member=P6
+Removed Member From Class: ClassName=Sheet1 Member=P7
+Added Component: Designator=*(ICM462XX)
+Added Component: Designator=*(GPS)
+Added Component: Designator=*(PMW-3901)
+Added Component: Designator=*(VL53C5X)
+Added Component: Designator=*(INA219)
+Added Component: Designator=*(DPS310)
+Added Pin To Net: NetName=3V3 Pin=*-1
+Added Pin To Net: NetName=3V3 Pin=*-1
+Added Pin To Net: NetName=3V3 Pin=*-1
+Added Pin To Net: NetName=5V Pin=*-1
+Added Pin To Net: NetName=5V Pin=*-1
+Added Pin To Net: NetName=3V3 Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-3
+Added Pin To Net: NetName=MISO Pin=*-3
+Added Pin To Net: NetName=MOSI Pin=*-3
+Added Pin To Net: NetName=SCL Pin=*-3
+Added Pin To Net: NetName=SCL Pin=*-3
+Added Pin To Net: NetName=TX Pin=*-3
+Added Pin To Net: NetName=CLK Pin=*-4
+Added Pin To Net: NetName=MOSI Pin=*-4
+Added Pin To Net: NetName=RX Pin=*-4
+Added Pin To Net: NetName=SCL Pin=*-4
+Added Pin To Net: NetName=SDA Pin=*-4
+Added Pin To Net: NetName=SDA Pin=*-4
+Added Pin To Net: NetName=CLK Pin=*-5
+Added Pin To Net: NetName=MISO Pin=*-5
+Added Pin To Net: NetName=V+ Pin=*-5
+Added Pin To Net: NetName=CS1 Pin=*-6
+Added Pin To Net: NetName=CS2 Pin=*-6
+Added Pin To Net: NetName=SDA Pin=*-6
+Added Pin To Net: NetName=RST Pin=*-7
+Added Pin To Net: NetName=V+ Pin=P4-2
+Added Member To Class: ClassName=Sheet1 Member=Component * ICM-426XX-MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * GPS NEO10M MODULE
+Added Member To Class: ClassName=Sheet1 Member=Component * PMW3901_Module
+Added Member To Class: ClassName=Sheet1 Member=Component * VL53C5X
+Added Member To Class: ClassName=Sheet1 Member=Component * INA219-Module
+Added Member To Class: ClassName=Sheet1 Member=Component * DPS310 Module
